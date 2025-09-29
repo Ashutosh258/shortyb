@@ -19,6 +19,17 @@ app.get("/:shortId", (req, res) => {
   res.redirect(originalUrl)
 })
 
+app.get("/", (req, res) => {
+  res.setHeader("Content-Type", "text/html")
+  res.send(`
+    <html>
+      <body style="background-color: black;">
+        <h1>Shortyb is running</h1>
+      </body>
+    </html>
+  `)
+})
+
 app.listen(process.env.PORT || 3000, () => 
   console.log("Server running...")
 )
