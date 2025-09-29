@@ -24,7 +24,7 @@ app.get("/", (req, res) => {
   res.send(`
     <html>
       <body style="background-color: black;">
-        <h1>Shortyb is running</h1>
+        <p style="color: white;">Shortyb is running</p>
       </body>
     </html>
   `)
