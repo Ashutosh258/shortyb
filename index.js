@@ -10,7 +10,7 @@ app.post("/shorten", (req, res) => {
   const { originalUrl } = req.body
   const shortId = nanoid(6)
   urlMap[shortId] = originalUrl
-  res.json({ shortUrl: `https://your-app.onrender.com/${shortId}` })
+  res.json({ shortUrl: `https://shortyb.onrender.com/${shortId}` })
 })
 
 app.get("/:shortId", (req, res) => {
